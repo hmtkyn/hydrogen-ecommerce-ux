@@ -1,0 +1,15 @@
+# Packaged skill artifacts (built, not versioned — upload to GitHub Releases)
+*.skill
+*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python (skill-creator tooling)
+__pycache__/
+*.pyc
+.venv/
+venv/
