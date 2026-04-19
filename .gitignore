@@ -8,6 +8,9 @@
 .vscode/
 *.swp
 
+# Claude Code local settings
+.claude/
+
 # Python (skill-creator tooling)
 __pycache__/
 *.pyc
